@@ -44,7 +44,7 @@ Datasets will be shared in this account as they are released.
 
 <p>
   <a href="https://www.youtube.com/channel/UCxGnHDjC3kmORUY2pn6grlw?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Make%20It%20Flow-FF0000?logo=youtube&logoColor=white" alt="Make It Flow on YouTube"></a>
-  <a href="https://www.linkedin.com/company/makeitflowwithsuperintelligence/"><img src="https://img.shields.io/badge/LinkedIn-Make%20It%20Flow-0A66C2?logo=linkedin&logoColor=white" alt="Make It Flow on LinkedIn"></a>
+  <a href="https://www.linkedin.com/company/makeitflowsi/"><img src="https://img.shields.io/badge/LinkedIn-Make%20It%20Flow-0A66C2?logo=linkedin&logoColor=white" alt="Make It Flow on LinkedIn"></a>
   <a href="https://makeitflow.si/blog"><img src="https://img.shields.io/badge/Blog-guides%20%26%20studies-14cfa0" alt="Make It Flow blog"></a>
   <a href="https://makeitflow.si"><img src="https://img.shields.io/badge/Website-makeitflow.si-0a0a0a" alt="makeitflow.si"></a>
 </p>
