@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://makeitflow.si">Website</a> ·
-  <a href="https://makeitflow.si/tools">151 free tools</a> ·
+  <a href="https://makeitflow.si/tools">179 free tools</a> ·
   <a href="https://makeitflow.si/docs/api">API</a> ·
   <a href="https://makeitflow.si/blog">Guides and studies</a> ·
   <a href="https://www.youtube.com/channel/UCxGnHDjC3kmORUY2pn6grlw">YouTube</a>
@@ -24,11 +24,18 @@
 | Product | What it does |
 |---|---|
 | **Website audit platform** | Grades any site for speed (Core Web Vitals), SEO, DNS, email deliverability (SPF, DKIM, DMARC), security headers, SSL, accessibility and AI search readiness, with a copy-paste fix for every issue. |
-| **151 free tools** | SEO, security, email, DNS, developer, image, PDF and business tools that run in your browser. |
+| **179 free tools** | SEO, security, email, DNS, developer, image, PDF and business tools that run in your browser. |
 | **Search Console dashboard and rank tracker** | Your real Google and Bing clicks, keywords and quick wins, with a weekly email. |
 | **Chrome extension** | A security and privacy inspector for the page you are on. |
 | **WordPress plugin** | Health checks from wp-admin, plus the full audit when you connect a free account. |
-| **Flows** *(coming soon)* | Trigger → filter → action automations on your website signals: downtime, SSL expiry, score drops, DMARC failures, ranking moves. Sends to Email, Telegram, Slack, Discord, Google Chat or any webhook. |
+| **Flows** | Trigger → filter → action automations on your website signals and business apps, with ready-made industry packs (dental, trades, law, accounting, real estate and more). Sends to Email, Slack, Telegram, SMS, Google Chat or any webhook. |
+
+### Open source
+
+| Repository | What it is |
+|---|---|
+| [flo-skills](https://github.com/makeitflow-si/flo-skills) | Industry automation skills (Agent Skills format, Claude Code plugins): missed-call text-back, tax season document chaser, order status and returns, open enrollment follow-up, agency client-site watch. Each comes with an n8n workflow. |
+| [makeitflow-mcp](https://github.com/makeitflow-si/makeitflow-mcp) | MCP connector guide: 15 read-only tools so Claude, Cursor or VS Code can read your sites, audits, security findings and flows. |
 
 ### Security first
 
